@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peaceoyeyiola.vercel.app/sitemap.xml
